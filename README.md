@@ -1,6 +1,6 @@
 # RefineViT
 
-Code for the paper **"RefineViT: Model Editing for Vision Transformers"**.
+Official implementation of the NeurIPS 2025 paper **"Model Editing for Vision Transformers"**.
 
 ## Method
 

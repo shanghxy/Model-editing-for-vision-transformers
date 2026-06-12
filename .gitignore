@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.npz
+*.npy
+*.pkl
+*.csv
+data/
+data_checkpoint/
+result/
+log/
+pretrained/
+.DS_Store
